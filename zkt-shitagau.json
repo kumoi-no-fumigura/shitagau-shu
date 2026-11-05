@@ -29,7 +29,10 @@
  "license": {
   "text": "CC0 1.0"
  },
- "translation": "",
+ "translation": {
+  "count": 248,
+  "note": "AI による現代語訳"
+ },
  "blocks": [
   {
    "id": "zkt-shitagau-0001",
@@ -3530,7 +3533,7 @@
   "blocks": 249,
   "chars": 5716,
   "poems": 249,
-  "yaku": 0,
+  "yaku": 248,
   "editions": 1,
   "updated": "2026-11-04",
   "updated_at": "2026-11-04T17:48:03+09:00"
